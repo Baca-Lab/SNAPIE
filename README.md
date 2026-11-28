@@ -259,9 +259,9 @@ Controls how the normalization step is executed:
 **batch**
 	Runs the normalization jointly across all samples, generating a single site-by-sample matrix. This mode is recommended when downstream analyses require direct comparison between samples.
 
---target-sites 
+--chromatin_count_target_sites (optional)
 
-Target regions BED file
+Specifies a BED file containing the target genomic regions for fragment quantification. If not provided, SNAPIE uses the default TSS/promoter reference regions.
 
 --chromatin_count_reference (optional)
 
